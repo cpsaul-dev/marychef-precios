@@ -1,7 +1,7 @@
 {
   "source": "https://heisse-preise.io/data/latest-canonical.json",
   "license": "MIT (badlogic/heissepreise) for the heisse-preise data and parsing",
-  "generatedAt": "2026-11-29T13:05:18.418Z",
+  "generatedAt": "2026-11-30T15:02:45.985Z",
   "columns": [
     "id",
     "name",
@@ -12,15 +12,15 @@
     "weighted",
     "category"
   ],
-  "total": 6989,
+  "total": 6985,
   "bySupermarket": {
-    "BILLA": 6024,
+    "BILLA": 6020,
     "SPAR": 965
   },
   "stores": {
     "BILLA": {
-      "count": 6024,
-      "updatedAt": "2026-11-29T13:05:18.418Z",
+      "count": 6020,
+      "updatedAt": "2026-11-30T15:02:45.985Z",
       "source": "https://heisse-preise.io/data/latest-canonical.json"
     },
     "SPAR": {
