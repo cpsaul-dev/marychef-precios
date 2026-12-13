@@ -1,7 +1,7 @@
 {
   "source": "https://heisse-preise.io/data/latest-canonical.json",
   "license": "MIT (badlogic/heissepreise) for the heisse-preise data and parsing",
-  "generatedAt": "2026-12-12T19:24:29.748Z",
+  "generatedAt": "2026-12-13T18:55:24.333Z",
   "columns": [
     "id",
     "name",
@@ -12,14 +12,14 @@
     "weighted",
     "category"
   ],
-  "total": 6042,
+  "total": 6041,
   "bySupermarket": {
-    "BILLA": 6042
+    "BILLA": 6041
   },
   "stores": {
     "BILLA": {
-      "count": 6042,
-      "updatedAt": "2026-12-12T19:24:29.748Z",
+      "count": 6041,
+      "updatedAt": "2026-12-13T18:55:24.333Z",
       "source": "https://heisse-preise.io/data/latest-canonical.json"
     }
   }
