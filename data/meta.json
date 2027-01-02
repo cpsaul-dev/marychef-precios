@@ -1,7 +1,7 @@
 {
   "source": "https://heisse-preise.io/data/latest-canonical.json",
   "license": "MIT (badlogic/heissepreise) for the heisse-preise data and parsing",
-  "generatedAt": "2027-01-01T12:21:31.475Z",
+  "generatedAt": "2027-01-02T11:12:33.185Z",
   "columns": [
     "id",
     "name",
@@ -19,7 +19,7 @@
   "stores": {
     "BILLA": {
       "count": 6019,
-      "updatedAt": "2027-01-01T12:21:31.475Z",
+      "updatedAt": "2027-01-02T11:12:33.185Z",
       "source": "https://heisse-preise.io/data/latest-canonical.json"
     }
   }
